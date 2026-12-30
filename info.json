@@ -1,0 +1,10 @@
+{
+    "name": "ficsmas",
+    "version": "0.1.0",
+    "title": "Ficsmas",
+    "author": "Minecraftchest2",
+    "factorio_version": "2.1",
+    "homepage": "https://github.com/dragonruler1000/ficsmas",
+    "dependencies": ["base>=2.1"],
+    "description": "A mod the adds the Ficsmas seasonal even from Satisfactory"
+}
