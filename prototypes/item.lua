@@ -2,6 +2,7 @@ local item_sounds = require("__base__.prototypes.item_sounds")
 local sounds = require("__base__.prototypes.entity.sounds")
 local item_tints = require("__base__.prototypes.item-tints")
 local item = "item"
+local fitem = "ficsmas-item"
 
 data:extend({
     {
@@ -34,5 +35,55 @@ data:extend({
         pick_sound = item_sounds.coin_inventory_pickup,
         drop_sound = item_sounds.coin_inventory_move,
         stack_size = 100
+    },
+    {
+        type = item,
+        name = "bow",
+        icon = "__base__/graphics/icons/factorio-logo-11tiles.png",
+        subgroup = fitem,
+        order = "d[bow]",
+        pick_sound = item_sounds.coin_inventory_pickup,
+        drop_sound = item_sounds.coin_inventory_move,
+        stack_size = 100
+    },
+    {
+        type = item,
+        name = "red_ornament",
+        icon = "__base__/graphics/icons/factorio-logo-11tiles.png",
+        order = "e[rornament]",
+        subgroup = fitem,
+        pick_sound = item_sounds.coin_inventory_pickup,
+        drop_sound = item_sounds.coin_inventory_move,
+        stack_size = 200
+    },
+    {
+        type = item,
+        name = "blue-ornament",
+        icon = "__base__/graphics/icons/factorio-logo-11tiles.png",
+        order = "e[b-ornament]",
+        subgroup = fitem,
+        stack_size = 200
+    },
+    {
+        type = item,
+        name = "copper-ornament",
+        icon = "__base__/graphics/icons/factorio-logo-11tiles.png",
+        order = "e[c-ornament]",
+        subgroup = fitem,
+        stack_size = 100
+    },
+    {
+        type = item,
+        name = "iron-ornament",
+        icon = "__base__/graphics/icons/factorio-logo-11tiles.png",
+        order = "e[i-ornament]",
+        subgroup = fitem,
+        stack_size = 100
+    },
+    {
+        type = item,
+        name = "ornament-bundle",
+        icon = "__base__/graphics/icons/factorio-logo-11tiles.png",
+        order = "e[c-ornament]",
     }
 })
