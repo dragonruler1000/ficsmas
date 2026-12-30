@@ -1,0 +1,6 @@
+{
+    "conventionalCommits.scopes": [
+        "mod info",
+        "items"
+    ]
+}
