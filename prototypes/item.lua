@@ -85,5 +85,31 @@ data:extend({
         name = "ornament-bundle",
         icon = "__base__/graphics/icons/factorio-logo-11tiles.png",
         order = "e[c-ornament]",
+        subgroup = fitem,
+        stack_size = 100
+    },
+    {
+        type = item,
+        name = "snow",
+        icon = "__base__/graphics/icons/factorio-logo-11tiles.png",
+        order = "f[snow]",
+        subgroup = fitem,
+        stack_size = 500
+    },
+    {
+        type = item,
+        name = "wreath",
+        icon = "__base__/graphics/icons/factorio-logo-11tiles.png",
+        order = "g[wreath]",
+        subgroup = fitem,
+        stack_size = 50
+    },
+    {
+        type = item,
+        name = "star",
+        icon = "__base__/graphics/icons/factorio-logo-11tiles.png",
+        order = "h[star]",
+        subgroup = fitem,
+        stack_size = 50
     }
 })
