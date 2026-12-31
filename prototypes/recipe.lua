@@ -2,7 +2,7 @@ data:extend({
     {
         type = "recipe",
         name = "blue-ornament",
-        categories = { "smelting" },
+        categories = { "multi-smelt" },
         energy_required = 0.5,
         allow_productivity = true,
         ingredients = { { type = "item", name = "gift", amount = 1 } },
@@ -20,7 +20,7 @@ data:extend({
     {
         type = "recipe",
         name = "copper-ornament",
-        categories = { "smelting" },
+        categories = { "multi-smelt" },
         energy_required = 0.5,
         allow_productivity = true,
         ingredients = {
@@ -54,6 +54,7 @@ data:extend({
     {
         type = "recipe",
         name = "ornament-bundle",
+        categories = { "advanced-crafting" },
         energy_required = 0.5,
         allow_productivity = true,
         ingredients = {
@@ -134,7 +135,7 @@ data:extend({
     {
         type = "recipe",
         name = "iron-ornament",
-        categories = { "smelting" },
+        categories = { "multi-smelt" },
         energy_required = 0.5,
         allow_productivity = true,
         ingredients = {
@@ -153,6 +154,27 @@ data:extend({
             {
                 type = "item",
                 name = "iron-ornament",
+                amount = 1
+            }
+        }
+    },
+    {
+        type = "recipe",
+        name = "red-ornament",
+        categories = { "multi-smelt" },
+        energy_required = 0.5,
+        allow_productivity = true,
+        ingredients = {
+            {
+                type = "item",
+                name = "gift",
+                amount = 1
+            }
+        },
+        results = {
+            {
+                type = "item",
+                name = "red-ornament",
                 amount = 1
             }
         }
