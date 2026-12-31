@@ -28,7 +28,7 @@ data:extend({
     },
     {
         type = item,
-        name = "candy_cane",
+        name = "candy-cane",
         icon = "__base__/graphics/icons/factorio-logo-11tiles.png",
         subgroup = "ficsmas-item",
         order = "c[candy_cane]",
@@ -48,7 +48,7 @@ data:extend({
     },
     {
         type = item,
-        name = "red_ornament",
+        name = "red-ornament",
         icon = "__base__/graphics/icons/factorio-logo-11tiles.png",
         order = "e[rornament]",
         subgroup = fitem,

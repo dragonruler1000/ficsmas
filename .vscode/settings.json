@@ -1,7 +1,8 @@
 {
     "conventionalCommits.scopes": [
         "mod info",
-        "items"
+        "items",
+        "recipies"
     ],
     "cSpell.words": [
         "fitem",
