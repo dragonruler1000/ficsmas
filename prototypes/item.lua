@@ -111,5 +111,14 @@ data:extend({
         order = "h[star]",
         subgroup = fitem,
         stack_size = 50
+    },
+    {
+        type = "item",
+        name = "multi-smelter",
+        icon = "__base__/graphics/icons/steel-furnace.png",
+        order = "a[smelter]",
+        subgroup = "ficsmas-building",
+        stack_size = 5,
+        place_result = "multi-smelter"
     }
 })

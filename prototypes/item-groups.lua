@@ -10,5 +10,11 @@ data:extend({
         name = "ficsmas-item",
         group = "ficsmas",
         order = "a"
+    },
+    {
+        type = "item-subgroup",
+        name = "ficsmas-building",
+        group = "ficsmas",
+        order = "b"
     }
 })

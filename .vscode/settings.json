@@ -2,7 +2,8 @@
     "conventionalCommits.scopes": [
         "mod info",
         "items",
-        "recipies"
+        "recipies",
+        "building"
     ],
     "cSpell.words": [
         "fitem",

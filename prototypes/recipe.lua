@@ -178,5 +178,35 @@ data:extend({
                 amount = 1
             }
         }
+    },
+    {
+        type = "recipe",
+        name = "multi-smelter",
+        energy_required = 3,
+        allow_productivity = false,
+        ingredients = {
+            {
+                type = "item",
+                name = "steel-furnace",
+                amount = 1
+            },
+            {
+                type = "item",
+                name = "steel-plate",
+                amount = 20
+            },
+            {
+                type = "item",
+                name = "stone-brick",
+                amount = 20
+            }
+        },
+        results = {
+            {
+                type = "item",
+                name = "multi-smelter",
+                amount = 1
+            }
+        }
     }
 })
