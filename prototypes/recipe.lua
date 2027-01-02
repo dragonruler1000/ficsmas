@@ -208,5 +208,54 @@ data:extend({
                 amount = 1
             }
         }
+    },
+    {
+        type = "recipe",
+        name = "gift-tree",
+        energy_required = 6,
+        allow_productivity = false,
+        ingredients = {
+            {
+                type = "item",
+                name = "gift",
+                amount = 50
+            },
+            {
+                type = "item",
+                name = "branch",
+                amount = 100
+            },
+            {
+                type = "item",
+                name = "red-ornament",
+                amount = 30
+            },
+            {
+                type = "item",
+                name = "blue-ornament",
+                amount = 30
+            }
+        },
+        results = {
+            {
+                type = "item",
+                name = "gift-tree",
+                amount = 1
+            }
+        }
+    },
+    {
+        type = "recipe",
+        name = "gift",
+        energy_required = 12,
+        allow_productivity = true,
+        ingredients = {},
+        results = {
+            {
+                type = "item",
+                name = "gift",
+                amount = 1
+            }
+        }
     }
 })

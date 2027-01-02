@@ -148,5 +148,96 @@ data:extend({
                 orientation_to_variation = false
             }
         }
+    },
+    {
+        type = "assembling-machine",
+        name = "gift-tree",
+        icon = "__base__/graphics/icons/assembling-machine-1.png",
+        flags = { "placeable-neutral", "placeable-player", "player-creation" },
+        minable = { mining_time = 1, result = "gift-tree" },
+        max_health = 600,
+        corpse = "assembling-machine-1-remnants",
+        dying_explosion = "assembling-machine-1-explosion",
+        icon_draw_specification = { shift = { 0, -0.3 } },
+        resistances = {
+            {
+                type = "fire",
+                percent = 99
+            }
+        },
+        collision_box = { { -1.2, -1.2 }, { 1.2, 1.2 } },
+        selection_box = { { -1.5, -1.5 }, { 1.5, 1.5 } },
+        damaged_trigger_effect = hit_effects.entity(),
+        circuit_wire_max_distance = assembling_machine_circuit_wire_max_distance,
+        circuit_connector = require("__base__.prototypes.entity.assembler-pictures").circuit_connector,
+        alert_icon_shift = util.by_pixel(0, -12),
+        graphics_set = require("__base__.prototypes.entity.assembler-pictures").assembler1_graphics_set,
+        animation_random_start_frame = true,
+        perceived_performance = { minimum = 0.125, maximum = 2.5 },
+        crafting_categories = { "gifts" },
+        crafting_speed = 1,
+        energy_source = {
+            type = "void",
+            render_no_network_icon = false
+        },
+        open_sound = sounds.machine_open,
+        close_sound = sounds.machine_close,
+        allowed_effects = { "speed", "productivity" },
+        effect_receiver = { uses_module_effects = true, uses_beacon_effects = true, uses_surface_effects = true },
+        impact_category = "wood",
+        working_sound = {
+            sound = {
+                filename = "__base__/sound/assembling-machine-t1-1.ogg",
+                volume = 0.7,
+                advanced_volume_control = assembling_machine_advanced_volume_control()
+            },
+            max_sounds_per_prototype = 7,
+            fade_in_ticks = 4,
+            fade_out_ticks = 20,
+            sound_accents = {
+                {
+                    sound = {
+                        variations = sound_variations(
+                            "__base__/sound/entity/assembling-machine/assembling-machine-t1-mech-movement", 3, 0.3
+                        ),
+                        audible_distance_modifier = 0.5,
+                        advanced_volume_control = assembling_machine_advanced_volume_control()
+                    },
+                    frame = 4
+                },
+                {
+                    sound = {
+                        variations = sound_variations(
+                            "__base__/sound/entity/assembling-machine/assembling-machine-t1-mech-impact", 7, 0.15
+                        ),
+                        audible_distance_modifier = 0.5,
+                        advanced_volume_control = assembling_machine_advanced_volume_control()
+                    },
+                    frame = 13
+                },
+                {
+                    sound = {
+                        variations = sound_variations(
+                            "__base__/sound/entity/assembling-machine/assembling-machine-t1-mech-movement", 3, 0.3
+                        ),
+                        audible_distance_modifier = 0.5,
+                        advanced_volume_control = assembling_machine_advanced_volume_control()
+                    },
+                    frame = 38
+                },
+                {
+                    sound = {
+                        variations = sound_variations(
+                            "__base__/sound/entity/assembling-machine/assembling-machine-mech-impact", 7, 0.15
+                        ),
+                        audible_distance_modifier = 0.5,
+                        advanced_volume_control = assembling_machine_advanced_volume_control()
+                    },
+                    frame = 43
+                }
+            }
+        },
+        water_reflection = require("__base__.prototypes.entity.assembler-pictures").water_reflection,
+        fixed_recipe = "gift"
     }
 })

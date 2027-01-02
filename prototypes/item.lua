@@ -120,5 +120,14 @@ data:extend({
         subgroup = "ficsmas-building",
         stack_size = 5,
         place_result = "multi-smelter"
+    },
+    {
+        type = "item",
+        name = "gift-tree",
+        icon = "__base__/graphics/icons/assembling-machine-1.png",
+        order = "b[gift-tree]",
+        subgroup = "ficsmas-building",
+        stack_size = 30,
+        place_result = "gift-tree"
     }
 })
