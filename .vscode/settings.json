@@ -3,7 +3,8 @@
         "mod info",
         "items",
         "recipies",
-        "building"
+        "building",
+        "technology"
     ],
     "cSpell.words": [
         "fitem",

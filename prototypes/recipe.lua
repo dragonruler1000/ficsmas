@@ -247,6 +247,8 @@ data:extend({
     {
         type = "recipe",
         name = "gift",
+        hidden = true,
+        categories = { "gifts" },
         energy_required = 12,
         allow_productivity = true,
         ingredients = {},

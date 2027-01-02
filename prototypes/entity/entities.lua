@@ -208,7 +208,7 @@ data:extend({
                 {
                     sound = {
                         variations = sound_variations(
-                            "__base__/sound/entity/assembling-machine/assembling-machine-t1-mech-impact", 7, 0.15
+                            "__base__/sound/entity/assembling-machine/assembling-machine-mech-impact", 7, 0.15
                         ),
                         audible_distance_modifier = 0.5,
                         advanced_volume_control = assembling_machine_advanced_volume_control()
@@ -238,6 +238,7 @@ data:extend({
             }
         },
         water_reflection = require("__base__.prototypes.entity.assembler-pictures").water_reflection,
-        fixed_recipe = "gift"
+        fixed_recipe = "gift",
+        energy_usage = "20kW"
     }
 })
